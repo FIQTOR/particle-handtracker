@@ -1,30 +1,30 @@
 
-# 🌌 Gesture Controlled 3D Particles
+# Gesture Controlled 3D Particles
 
 An interactive 3D WebGL experience using **Three.js** and **MediaPipe Hand Landmarker**. This web application renders 25,000 GPU-accelerated particles that reform into various 3D parametric shapes and react in real-time to hand gestures detected via your webcam.
 
 ---
 
-## ✨ Features
+## Features
 
-- 🖐️ **Real-time AI Gesture Tracking**: Expands (explodes) and contracts (forms shapes) particles based on hand openness using MediaPipe Vision Tasks API.
-- 🎨 **Dynamic 3D Shapes**: Smooth CPU/GPU transitions between multiple 3D models:
-  - 💖 Heart (Parametric 3D volume)
-  - 🪐 Saturn (Planet body with tilted rings)
-  - 🌸 Flower (Rose curve formula)
-  - 🧘 Statue / Buddha (Meditating silhouette)
-  - 🎆 Bang / Fireworks (Wispy explosion trails)
-  - 🔮 Sphere (Uniform spherical distribution)
-- ⚡ **Custom GLSL Shaders**: Uses custom Vertex and Fragment shaders featuring Simplex noise, additive blending, and point-size attenuation for realistic glowing particle effects.
-- 🎛️ **Interactive Controls**:
+- **Real-time AI Gesture Tracking**: Expands (explodes) and contracts (forms shapes) particles based on hand openness using MediaPipe Vision Tasks API.
+- **Dynamic 3D Shapes**: Smooth CPU/GPU transitions between multiple 3D models:
+  - Heart (Parametric 3D volume)
+  - Saturn (Planet body with tilted rings)
+  - Flower (Rose curve formula)
+  - Statue / Buddha (Meditating silhouette)
+  - Bang / Fireworks (Wispy explosion trails)
+  - Sphere (Uniform spherical distribution)
+- **Custom GLSL Shaders**: Uses custom Vertex and Fragment shaders featuring Simplex noise, additive blending, and point-size attenuation for realistic glowing particle effects.
+- **Interactive Controls**:
   - Live webcam feedback feed overlay.
   - Custom color picker to change particle hues dynamically.
   - Manual expansion slider fallback when a camera is unavailable or disabled.
-- 💎 **Modern UI/UX**: Sleek dark glassmorphism interface built with Tailwind CSS.
+- **Modern UI/UX**: Sleek dark glassmorphism interface built with Tailwind CSS.
 
 ---
 
-## 🛠️ Tech Stack & Dependencies
+## Tech Stack & Dependencies
 
 - **HTML5 & CSS3**
 - **[Three.js (r128)](https://threejs.org/)** — WebGL 3D graphics rendering engine.
@@ -34,7 +34,7 @@ An interactive 3D WebGL experience using **Three.js** and **MediaPipe Hand Landm
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Since this project uses client-side WebGL and ESM modules loaded via CDNs, no installation or build process (like `npm install`) is strictly required to run it locally.
 
@@ -73,14 +73,14 @@ npx serve .
 
 ---
 
-## 🎮 How to Control
+## How to Control
 
-### 🖐️ Hand Gestures
+### Hand Gestures
 
 * **Open Hand / Spread Fingers**: Expands particles outward into a chaotic, diffused cloud.
 * **Closed Fist**: Contracts particles back into the selected 3D shape.
 
-### 🎛️ On-Screen Panel
+### On-Screen Panel
 
 * **Model Shape**: Click any shape button (*Heart, Saturn, Flower, Statue, Bang, Sphere*) to transition the target shape.
 * **Particle Color**: Use the color picker to set custom particle glow colors.
@@ -88,7 +88,7 @@ npx serve .
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. **Vision Engine**: MediaPipe processes webcam frames at runtime, calculating the distance between the **Wrist Landmark (`0`)** and **Middle Finger Tip (`12`)** relative to palm width to compute a normalized `openness` index (`0.0` to `1.0`).
 2. **Buffer Geometry Interpolation**: Position updates smoothly transition `target` vertex attributes when switching models.
@@ -96,7 +96,7 @@ npx serve .
 
 ---
 
-## 📜 License
+## License
 
 Distributed under the MIT License. Feel free to fork, modify, and build upon this project!
 
